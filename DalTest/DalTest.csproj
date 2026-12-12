@@ -9,7 +9,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\ClassLibrary1\DalFacade.csproj" />
-    <ProjectReference Include="..\DalList\DalList.csproj" />
     <ProjectReference Include="..\Tools\Tools.csproj" />
   </ItemGroup>
 

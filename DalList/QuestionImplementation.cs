@@ -121,7 +121,7 @@ internal class QuetionImplementation : IQuestion
         }
 
         var exception = new KeyNotFoundException("No question matches the supplied filter");
-        Tools.LogManager.logWriter(MethodBase.GetCurrentMethod()?.DeclaringType?.FullName ?? "Dal.QuetionImplementation", MethodBase.GetCurrentMethod()?.Name ?? nameof(Read), exception);
+        Tools.LogManager.logWriter(MethodBase.GetCurrentMethod()?.DeclaringType?.FullName ?? "Dal.QuetionImplementation", MethodBase.GetCurrentMethod()?.Name ?? nameof(Read), exception.Message);
         throw exception;
     }
 
@@ -185,7 +185,7 @@ internal class QuetionImplementation : IQuestion
         else
         {
             var exception = new KeyNotFoundException($"This question didnt found");
-            Tools.LogManager.logWriter(MethodBase.GetCurrentMethod()?.DeclaringType?.FullName ?? "Dal.QuetionImplementation", MethodBase.GetCurrentMethod()?.Name ?? nameof(Update), exception);
+            Tools.LogManager.logWriter(MethodBase.GetCurrentMethod()?.DeclaringType?.FullName ?? "Dal.QuetionImplementation", MethodBase.GetCurrentMethod()?.Name ?? nameof(Update), exception.Message);
             throw exception;
         }
         Tools.LogManager.logWriter(
