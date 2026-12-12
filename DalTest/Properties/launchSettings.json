@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "DalTest": {
+      "commandName": "Project",
+      "dotnetRunMessages": true
+    }
+  }
+}
