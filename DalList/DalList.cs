@@ -1,7 +1,7 @@
 ﻿using DalApi;
 namespace Dal;
 
-public class DalList : IDal
+internal sealed class DalList : IDal
 {
     public IStudent Student => new StudentImplementation();
 
@@ -13,6 +13,14 @@ public class DalList : IDal
 
     public IQuestionExaminee QuestionExaminee => new QuestionExamineeImplementation();
 
+    private DalList()
+    {
+
+    }
 
 
+
+    private static readonly DalList instance = new DalList();
+
+    public static  DalList Instance { get => instance; }
 }

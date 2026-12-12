@@ -7,9 +7,9 @@ public static class Initialization
 {
     private static IDal s_dal = null!;
 
-    public static void Initialize(IDal dal)
+    public static void Initialize()
     {
-        s_dal = dal;
+        s_dal = DalApi.Factory.Get;
         CreateStudents();
         CreateTests();
         CreateQuestions();
@@ -117,4 +117,8 @@ public static class Initialization
         s_dal.QuestionExaminee.Create(new QuestionExaminee(312345679, 1, 2, 2));
     }
 
+    internal static void Initialize(object s_dal)
+    {
+        throw new NotImplementedException();
+    }
 }
