@@ -4,7 +4,11 @@ using System.Text;
 
 namespace BO
 {
-    internal class Answer
+    public class Answer
     {
+        public int IdAnswer { get; set; }
+        public int idQuestion { get; set; }
+        public string AnswerContent { get; set; }
+
     }
 }

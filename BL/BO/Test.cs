@@ -4,7 +4,12 @@ using System.Text;
 
 namespace BO
 {
-    internal class Test
+    public class Test
     {
+        public int TestId { get; set; }
+        public TestSubject Subject { get; set; }
+        public DateTime TestDate { get; set; }
+        public int AmountQuestion { get; set; }
+
     }
 }

@@ -4,7 +4,10 @@ using System.Text;
 
 namespace BlApi
 {
-    internal interface IBl
+    public interface IBl
     {
+        IAnswer Answer { get; }
+        ITest Test { get; }
+        IQuestionExaminee QuestionExaminee { get; }
     }
 }

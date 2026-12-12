@@ -4,7 +4,7 @@ using System.Text;
 
 namespace BlApi
 {
-    internal interface IQuestionExaminee
+    public interface IQuestionExaminee
     {
     }
 }

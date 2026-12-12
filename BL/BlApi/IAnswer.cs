@@ -4,7 +4,7 @@ using System.Text;
 
 namespace BlApi
 {
-    internal interface IAnswer
+    public interface IAnswer
     {
     }
 }

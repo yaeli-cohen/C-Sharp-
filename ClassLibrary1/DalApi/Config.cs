@@ -1,6 +1,10 @@
+<<<<<<< HEAD
 ﻿
 namespace DalApi;
 
+=======
+﻿namespace DalApi;
+>>>>>>> d6864fa79f7660e15890b2449e5de72885dd60fc
 using System.Xml.Linq;
 
 static class DalConfig

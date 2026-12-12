@@ -4,7 +4,8 @@ using System.Text;
 
 namespace BlApi
 {
-    internal interface ITest
+    public interface ITest
     {
+     
     }
 }

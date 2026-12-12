@@ -1,10 +1,3 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
+﻿namespace BO;
 
-namespace BO
-{
-    internal class Enums
-    {
-    }
-}
+public enum TestSubject { MATH, ENGLISH, TECHNOLOGY, GRAMMAR, GEOGRAPHY }

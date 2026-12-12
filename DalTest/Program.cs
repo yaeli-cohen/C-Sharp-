@@ -8,7 +8,11 @@ namespace DalTest;
 
 public class Program
 {
+<<<<<<< HEAD
     private static readonly IDal s_dal =DalApi.Factory.Get;
+=======
+    private static readonly IDal s_dal = DalApi.Factory.Get;
+>>>>>>> d6864fa79f7660e15890b2449e5de72885dd60fc
     public static void Main(string[] args)
     {
         Initialization.Initialize();

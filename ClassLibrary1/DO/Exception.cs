@@ -1,26 +1,26 @@
-﻿namespace DalTest;
+﻿namespace DalApi;
 
-public class IdNotFoundExeception : Exception
+public class IdNotFoundException : Exception
 {
-    public IdNotFoundExeception(string message)
+    public IdNotFoundException(string message)
         : base(message) { }
 
-    public IdNotFoundExeception(string message, Exception innerException)
+    public IdNotFoundException(string message, Exception innerException)
         : base(message, innerException) { }
 }
 
-public class IdExistsExeception : Exception
+public class IdExistsException : Exception
 {
-    public IdExistsExeception(string message)
+    public IdExistsException(string message)
     : base(message) { }
 
-    public IdExistsExeception(string message, Exception innerException) : base(message, innerException) { }
+    public IdExistsException(string message, Exception innerException) : base(message, innerException) { }
 }
 
-public class InvalidFieldsExeception : Exception
+public class InvalidFieldsException : Exception
 {
-    public InvalidFieldsExeception(string message)
+    public InvalidFieldsException(string message)
     : base(message) { }
 
-    public InvalidFieldsExeception(string message, Exception innerException) : base(message, innerException) { }
+    public InvalidFieldsException(string message, Exception innerException) : base(message, innerException) { }
 }
