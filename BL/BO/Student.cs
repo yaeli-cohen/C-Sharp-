@@ -6,7 +6,14 @@ using System.Threading.Tasks;
 
 namespace BO
 {
-    internal class Class1
+    public class Student
     {
+        public int StudentId { get; set; }
+        public string StudentName { get; set; }
+        public int TestId { get; set; }
+
+        public int? Mark { get; set; }
+
+
     }
 }

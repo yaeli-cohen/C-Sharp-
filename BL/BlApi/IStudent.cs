@@ -6,7 +6,9 @@ using System.Threading.Tasks;
 
 namespace BlApi
 {
-    internal interface Interface1
+    public interface IStudent
     {
+
+
     }
 }
