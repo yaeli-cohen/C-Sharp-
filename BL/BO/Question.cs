@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BO
 {
-    internal class Class1
+    internal class Question
     {
     }
 }
