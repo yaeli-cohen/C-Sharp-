@@ -7,12 +7,15 @@ using System.Threading.Tasks;
 namespace BO
 {
     public class Student
+
     {
         public int StudentId { get; set; }
         public string StudentName { get; set; }
         public int TestId { get; set; }
         public int? Mark { get; set; }
-        public List<Answer> Answers { get; set; } = new List<Answer>();
+        public List<QuestionExaminee> QuestionExaminee { get; set; } = new List<QuestionExaminee>();
+
+
 
 
     }

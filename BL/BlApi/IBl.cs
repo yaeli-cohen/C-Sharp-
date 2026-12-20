@@ -9,7 +9,7 @@ namespace BlApi
     {
 
         IStudent Student { get; }
-        IQuestion Question { get; }
+        DalApi.IQuestion Question { get; }
         IAnswer Answer { get; }
         ITest Test { get; }
         IQuestionExaminee QuestionExaminee { get; }

@@ -15,14 +15,14 @@ internal class AnswerImplementation : IAnswer
                                 funcName: MethodBase.GetCurrentMethod().Name,
                                 message: $"The answer {item.AnswerId} entered to create answer function {DateTime.Now}"
                             );
-        Answer copyAnswer = item with { AnswerId = DataSource.Config.InitialAnswer };
-        DataSource.answers.Add(copyAnswer);
+        Answer newAnswer = item with { AnswerId = DataSource.Config.InitialAnswer };
+        DataSource.answers.Add(newAnswer);
         Tools.LogManager.logWriter(
                         projectName: MethodBase.GetCurrentMethod().DeclaringType.FullName,
                         funcName: MethodBase.GetCurrentMethod().Name,
                         message: $"The answer {item.AnswerId} successfully created answer function {DateTime.Now}"
                     );
-        return copyAnswer.AnswerId;
+        return newAnswer.AnswerId;
 
 
         Tools.LogManager.logWriter(

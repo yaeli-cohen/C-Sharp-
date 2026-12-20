@@ -7,6 +7,14 @@ namespace Dal;
 
 internal class StudentImplementation : IStudent
 {
+
+
+    public  long uniqCodeForStudent(int studentId, int testId)
+    {
+        return long.Parse($"{studentId:D8}{testId:D4}");
+    }
+    
+
     public int Create(Student item)
     {
         Tools.LogManager.logWriter(
@@ -25,6 +33,7 @@ internal class StudentImplementation : IStudent
                     );
         }
         DataSource.Students.Add(item);
+        long code =uniqCodeForStudent(item.StudentId, item.TestId);
         Tools.LogManager.logWriter(
                         projectName: MethodBase.GetCurrentMethod().DeclaringType.FullName,
                         funcName: MethodBase.GetCurrentMethod().Name,
