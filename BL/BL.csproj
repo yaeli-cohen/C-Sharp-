@@ -1,10 +1,10 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <BaseOutputPath>$(SolutionDir)\bin\</BaseOutputPath>
+    <PackageOutputPath>$(SolutionDir)\bin\</PackageOutputPath>
 	      <OutputPath>$(SolutionDir)\bin\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
@@ -15,6 +15,7 @@
 	  <UseCommonOutputDirectory>true</UseCommonOutputDirectory>
 
 	  <RootNamespace />
+	  
   </PropertyGroup>
 
   <ItemGroup>

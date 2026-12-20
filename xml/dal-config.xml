@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <config>
+<<<<<<< HEAD
+<dal>list</dal>
+<dal-packages>
+<list>DalList</list>
+<xml>DalXml</xml>
+</dal-packages>
+</config>
+=======
 	<dal>list</dal>
 	<dal-packages>
 		<list>DalList</list>
 		<xml>DalXml</xml>
 	</dal-packages>
 </config>
+>>>>>>> d6864fa79f7660e15890b2449e5de72885dd60fc

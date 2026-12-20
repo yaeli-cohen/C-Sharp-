@@ -11,8 +11,8 @@ namespace BO
         public int StudentId { get; set; }
         public string StudentName { get; set; }
         public int TestId { get; set; }
-
         public int? Mark { get; set; }
+        public List<Answer> Answers { get; set; } = new List<Answer>();
 
 
     }
