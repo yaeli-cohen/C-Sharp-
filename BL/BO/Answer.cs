@@ -6,8 +6,8 @@ namespace BO
 {
     public class Answer
     {
-        public int IdAnswer { get; set; }
-        public int idQuestion { get; set; }
+        public int AnswerId { get; set; }
+        public int QuestionId { get; set; }
         public string AnswerContent { get; set; }
-        bool correctAns { get; set; }    }
+        bool CorrectAns { get; set; }    }
 }
