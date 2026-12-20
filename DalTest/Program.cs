@@ -178,14 +178,14 @@ public class Program
                     {
                         Read<Student>(s_dal.Student);
                     }
-                    catch (IdNotFoundExeception ex)
+                    catch (IdNotFoundException ex)
                     {
 
                         //   File.AppendAllText(Tools.logRoute, $"שגיאה: {ex.Message}\n");
 
                         Console.WriteLine($"שגיאה: {ex.Message}");
                     }
-                    catch (InvalidFieldsExeception ex)
+                    catch (InvalidFieldsException ex)
                     {
 
                         //   File.AppendAllText(Tools.logRoute, $"שגיאה: {ex.Message}\n");
@@ -213,7 +213,7 @@ public class Program
                     {
                         Delete(s_dal.Student);
                     }
-                    catch (IdNotFoundExeception ex)
+                    catch (IdNotFoundException ex)
 
                     {
                         // file.appendAllText(Tools.logRoute, $"שגיאה: {ex.Message}\n");
@@ -222,7 +222,7 @@ public class Program
 
                         Console.WriteLine($"שגיאה: {ex.Message}");
                     }
-                    catch (InvalidFieldsExeception ex)
+                    catch (InvalidFieldsException ex)
                     {
 
                         //   File.AppendAllText(Tools.logRoute, $"שגיאה: {ex.Message}\n");
@@ -364,7 +364,7 @@ public class Program
         Console.WriteLine("Enter ID to delete:");
         if (!int.TryParse(Console.ReadLine(), out int id))
         {
-            throw new InvalidFieldsExeception("Invalid ID format entered.");
+            throw new InvalidFieldsException("Invalid ID format entered.");
         }
 
         s_dal.Delete(id);
@@ -428,8 +428,7 @@ public class Program
 
     public static void AddQuestion()
     {
-        Console.WriteLine("Enter Question ID:");
-        int id = int.Parse(Console.ReadLine());
+
         Console.WriteLine("Enter Question Subject (MATH, ENGLISH, TECHNOLOGY):");
         string subjectInput = Console.ReadLine();
         if (!Enum.TryParse(subjectInput, true, out TestSubject subject))
@@ -441,7 +440,7 @@ public class Program
         string content = Console.ReadLine();
         Console.WriteLine("Enter Right Answer ID:");
         int rightAns = int.Parse(Console.ReadLine());
-        var question = new Question(id, subject, content, rightAns);
+        var question = new Question(0, subject, content, rightAns);
         try
         {
             s_dal.Question.Create(question);
@@ -489,13 +488,12 @@ public class Program
     
     public static void AddAnswer()
     {
-        Console.WriteLine("Enter Answer ID:");
-        int id = int.Parse(Console.ReadLine());
+        
         Console.WriteLine("Enter Question ID:");
         int questionId = int.Parse(Console.ReadLine());
         Console.WriteLine("Enter Answer Content:");
         string content = Console.ReadLine();
-        var answer = new Answer(id, questionId, content);
+        var answer = new Answer(0, questionId, content);
         try
         {
             s_dal.Answer.Create(answer);

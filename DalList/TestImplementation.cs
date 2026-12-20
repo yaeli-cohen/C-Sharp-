@@ -15,25 +15,21 @@ internal class TestImplementation : ITest
         Tools.LogManager.logWriter(
                            projectName: MethodBase.GetCurrentMethod().DeclaringType.FullName,
                            funcName: MethodBase.GetCurrentMethod().Name,
-                           message: $"The test {item.TestId} entered to create test function {DateTime.Now}"
-                       );
-        try
-        {
+                           message: $"The test {item.TestId} entered to create test function {DateTime.Now}");
+       
 
-            int Id = DataSource.Config.InitialTest;
+           // int Id = DataSource.Config.InitialTest;
 
-            Test copyTest = item with { TestId = Id };
+            Test newTest = item with { TestId=DataSource.Config.InitialTest };
 
-            DataSource.Tests.Add(copyTest);
+            DataSource.Tests.Add(newTest);
             Tools.LogManager.logWriter(
                            projectName: MethodBase.GetCurrentMethod().DeclaringType.FullName,
                            funcName: MethodBase.GetCurrentMethod().Name,
                            message: $"The test {item.TestId} successfully created test function {DateTime.Now}"
                        );
-            return Id;
-        }
-        catch
-        {
+            return newTest.TestId;
+        
 
             throw new NotImplementedException();
             Tools.LogManager.logWriter(
@@ -42,8 +38,7 @@ internal class TestImplementation : ITest
                            message: $"The test {item.TestId} failed to create test function {DateTime.Now}"
                        );
         }
-    }
-
+    
     public void Delete(int id)
     {
         Tools.LogManager.logWriter(
