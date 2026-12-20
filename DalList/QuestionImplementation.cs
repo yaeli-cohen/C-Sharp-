@@ -18,18 +18,16 @@ internal class QuetionImplementation : IQuestion
 
         try
         {
-            if (DataSource.questions.Any(q => q.QuestionId == item.QuestionId))
-            {
-                throw new Exception($"Question with id {item.QuestionId} already exists");
-            }
+            Question newQuestion = item with { QuestionId = DataSource.Config.QuestionId };
+            DataSource.questions.Add(newQuestion);
+           
 
-            DataSource.questions.Add(item);
             Tools.LogManager.logWriter(
                         projectName: MethodBase.GetCurrentMethod().DeclaringType.FullName,
                         funcName: MethodBase.GetCurrentMethod().Name,
                         message: $"The question {item.QuestionId} successfully created question function {DateTime.Now}"
                     );
-            return item.QuestionId;
+            return newQuestion.QuestionId;
 
         }
         catch (Exception)
