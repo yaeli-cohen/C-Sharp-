@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using  BO;
 
 namespace BlApi
 {
@@ -21,4 +22,9 @@ namespace BlApi
         public List<Question> StartTest(Student s);
 
     } 
+        List<Test?> GetTestsForStudent(int studentId);
+
+        int CheckTest(int testId, int studentId, List<int> answers);
+
+    }
 }

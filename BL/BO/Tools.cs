@@ -118,7 +118,28 @@ namespace BO
 
         ///////////////////
         ///
+        public static BO.Answer ConvertAnswerToBO(DO.Answer a)
+        {
+            return new BO.Answer()
+            {
+                AnswerId = a.AnswerId,
+                QuestionId = a.QuestionId,
+                AnswerContent = a.AnswerContent,
+                //CorrectAns = a.CorrectAns
+            };
 
+        }
+
+        public static DO.Answer ConvertAnswerToDO(BO.Answer a)
+        {
+            return new DO.Answer()
+            {
+                AnswerId = a.AnswerId,
+                QuestionId = a.QuestionId,
+                AnswerContent = a.AnswerContent,
+                //CorrectAns = a.CorrectAns
+            };
+        }
         public static BO.Student ConvertStudentToBO(DO.Student s)
         {
             return new BO.Student()
@@ -130,23 +151,8 @@ namespace BO
             };
 
         }
-        public static BO.Answer ConvertAnswerToBO(DO.Answer a)
-        {
-            return new BO.Answer()
-            {
-                AnswerId = a.AnswerId,
-                QuestionId = a.QuestionId,
-                StudentId = a.StudentId,
-                AnswerText = a.AnswerText
-            };
+       
 
-        //         public int IdAnswer { get; set; }
-        //public int idQuestion { get; set; }
-        //public string AnswerContent { get; set; }
-        //bool correctAns { get; set; }
-    }
-}
-        }
         public static DO.Student ConvertStudentToDO(BO.Student s)
         {
             return new DO.Student()
@@ -185,7 +191,7 @@ namespace BO
             return new BO.Question()
             {
                 QuestionId = q.QuestionId,
-                TestSubject = q.TestSubject;
+                DO.TestSubject Subject = (BO.TestSubject)q.Subject,
                 QuestionContent = q.QuestionContent,
                 RightAns = q.RightAns
             };
